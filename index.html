@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adedonha Boom!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="setup-screen" class="screen active">
+        <h1>Adedonha BOOM! 💥</h1>
+        <div class="player-setup">
+            <input type="text" id="player-name-input" placeholder="Digite o nome do jogador (Máx 10)">
+            <button id="add-player-btn">Adicionar Jogador</button>
+        </div>
+        <h3>Jogadores Registrados:</h3>
+        <ul id="player-list"></ul>
+        <button id="start-game-btn" disabled>Começar o Jogo!</button>
+    </div>
+
+    <div id="game-screen" class="screen">
+        <div id="scoreboard">
+            </div>
+
+        <div class="game-area">
+            <div id="roulette-display">
+                <div id="current-letter">?</div>
+                <div id="current-theme">TEMA</div>
+            </div>
+            
+            <button id="spin-btn">Girar Roleta e Tema!</button>
+
+            <div id="turn-info">
+                <h2 id="current-player-turn">Vez de: ...</h2>
+                <div id="timer-display">10</div>
+            </div>
+
+            <div id="answer-area">
+                <input type="text" id="answer-input" placeholder="Digite sua resposta RÁPIDO!" disabled>
+                <button id="submit-answer-btn" disabled>Enviar</button>
+                
+                <div id="vote-area" class="hidden">
+                    <h3>Validar resposta: <span id="answer-to-validate"></span></h3>
+                    <p>Os outros jogadores (que não sejam o da vez) devem decidir:</p>
+                    <button id="vote-accept-btn">✅ Resposta Válida (Passar Vez)</button>
+                    <button id="vote-reject-btn">❌ Resposta Inválida (Eliminar)</button>
+                </div>
+            </div>
+
+            <div id="message-display"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
